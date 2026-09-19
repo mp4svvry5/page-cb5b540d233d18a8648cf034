@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "bfb4decf9b9ac576ae3937e4",
+  "owner": "mp4svvry5",
+  "repo": "page-cb5b540d233d18a8648cf034",
+  "title": "森林互联(7KM)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "cb5b540d233d18a8648cf034",
+      "a": "森林互联(7KM)",
+      "b": "Clash Mi客户端快速下载",
+      "entity": "森林互联(7KM)",
+      "brand": "森林互联(7KM)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "b7c231387cb07b5309ed42f6da012f6ead99e60498df60a3385d4e62d0c8cbb0",
+      "content": {
+        "primary_entity": "森林互联(7KM)",
+        "keyword1": "森林互联(7KM)",
+        "keyword2": "Clash Mi客户端快速下载",
+        "content": {
+          "AI_CLIENTS_INTRO": "根据设备系统选择适配的客户端，订阅导入后即可连接节点。",
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选择套餐，导入订阅后即可开始使用。",
+          "AI_CLOSING_TITLE": "选对套餐轻松连接",
+          "AI_DESCRIPTION": "，森林互联(7KM)提供基础、旗舰与团队三档方案，月付从 ¥15 起，年付更划算。基础版适合轻度浏览，旗舰版增加 IPLC 专线并优化游戏延迟，团队版可 20 台设备同时在线。下单后按客户端文档导入订阅即可连接节点。",
+          "AI_FEATURES_INTRO": "从套餐档次、设备数量到订阅周期，三方面确定合适方案。",
+          "AI_FEATURES_TITLE": "套餐与设备要点",
+          "AI_FEATURE_TEXT_1": "基础版 100GB 供 3 台设备，旗舰版 300GB 供 5 台，团队版 1000GB 供 20 台。",
+          "AI_FEATURE_TEXT_2": "旗舰版含 IPLC 专线游戏加速，团队版支持企业定制路由与专属客户经理。",
+          "AI_FEATURE_TEXT_3": "基础版年付 ¥150，旗舰版年付 ¥350，团队版年付 ¥850，长期使用选年付更省。",
+          "AI_FEATURE_TITLE_1": "按需挑套餐",
+          "AI_FEATURE_TITLE_2": "看设备与线路",
+          "AI_FEATURE_TITLE_3": "订阅周期灵活",
+          "AI_GUIDE_INTRO": "先确认设备数量与流量需求，再依客户端文档配置订阅。",
+          "AI_GUIDE_TITLE": "三步完成配置",
+          "AI_HERO_INTRO": "森林互联(7KM)提供基础、旗舰与团队三档套餐，月付与年付可选。旗舰版增加 IPLC 专线并优化游戏延迟，团队版支持 20 台设备同时在线。按设备选择客户端，导入订阅后即可连接节点。",
+          "AI_HERO_SUBTITLE": "森林互联多设备加速方案",
+          "AI_HIGHLIGHT_1": "月付 ¥15 起，年付更省",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线",
+          "AI_HIGHLIGHT_3": "多端订阅导入配置",
+          "AI_PLANS_INTRO": "基础版适合轻度使用，旗舰版平衡流量与线路，团队版满足多设备高流量。",
+          "AI_PLANS_TITLE": "三档套餐对比",
+          "AI_STEP_TEXT_1": "根据设备数量与月流量选择基础、旗舰或团队版，年付可省更多。",
+          "AI_STEP_TEXT_2": "查看所选客户端对系统版本与网络环境的要求，确认设备可安装。",
+          "AI_STEP_TEXT_3": "按客户端文档导入订阅链接，选择线路后连接节点即可。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_VISUAL_TITLE": "森林互联多设备加速",
+          "AI_FAQ_ANSWER_1": "基础版支持3台设备同时在线，适合手机或电脑单人多设备使用。旗舰版支持5台，团队版支持20台，多设备家庭或办公环境建议选更高档位。",
+          "AI_FAQ_ANSWER_2": "可以。按年付只需支付十个月费用，基础版¥150/年，旗舰版¥350/年，团队版¥850/年，比按月购买更划算。",
+          "AI_FAQ_ANSWER_3": "基础版提供普通线路节点，旗舰版包含全节点原生流媒体解锁与IPLC专线游戏加速优化，团队版使用VIP专属高带宽节点。",
+          "AI_FAQ_ANSWER_4": "先确认设备数量与月流量需求，再参照客户端文档下载对应版本，导入订阅后即可连接使用，无需额外配置。",
+          "AI_FAQ_ANSWER_5": "7KM支持7x24优先工单支持，旗舰版与团队版可优先响应，团队版还配有专属客户经理跟进需求。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "一个套餐可以几台设备同时使用？",
+          "AI_FAQ_QUESTION_2": "按年付和按月付费用有区别吗？",
+          "AI_FAQ_QUESTION_3": "不同套餐的节点线路有什么不同？",
+          "AI_FAQ_QUESTION_4": "第一次使用需要做什么准备？",
+          "AI_FAQ_QUESTION_5": "遇到问题怎么获得支持？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "2bfa2ce481718dbd60ae85895c913035017ff3781bbae134e9c40d8c05d2a040",
+    "sitemap.xml": "5ff71a29e280973450dcf27bfbe05900cc6b7e6dc535fd43d6294d7de00b091e",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "cc4b269c859484b9342895c1d02568a5c1b3e3b52d7adfe741c8776c42888f55"
+}
